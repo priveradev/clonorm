@@ -1,0 +1,16 @@
+datasource:
+  provider: sqlite
+  url: testing_db.sqlite
+
+models:
+  User:
+    id: Int @id @default(autoincrement)
+    name: String
+    email: String @unique
+  PaymentTemplate:
+    id: Int @id @default(autoincrement)
+    slug: String
+    amount: Int
+    description: String?
+    recurrence: String
+    recurrence_payment_span: String
