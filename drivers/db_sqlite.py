@@ -2,6 +2,7 @@ import aiosqlite
 
 
 class SQLITEDriver:
+
     async def find(self):
         ...
 
@@ -21,4 +22,7 @@ class SQLITEDriver:
         ...
 
     async def _assert_table(self):
+        ...
+
+    async def _assert_database(self):
         ...
